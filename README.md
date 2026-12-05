@@ -22,17 +22,53 @@
 
 > *"I am Loki, of Asgard, and I am burdened with glorious purpose."*
 
+## 🧑‍💻 About
+
+**Joao Victor Carvalho Viana** — Data Analyst & AI Automation Builder based in
+Divino, MG, Brazil. I build intelligent automations with **Python**, **SQL** and
+**TypeScript**, and I learn in public: 50k+ XP and Level 22 on DIO.
+
+## 🏆 Highlights
+
+- **#1 DIO Weekly Ranking** — top of the DIO leaderboard (50.000+ XP)
+- **16 advanced DIO formations** across AI Agents, Machine Learning, QA/Cypress,
+  CI/CD with GitLab, GCP, Blockchain, IoT, TypeScript Fullstack, Spring WebFlux,
+  Unity, Swift/iOS, Scrum, SQL and CRM Dynamics 365
+- Builder of original CLI tools (see Featured Projects below)
+
+## 🚀 Featured Projects
+
+- [**Passaporte DevAuto**](https://github.com/RaybowFlash-cf/passaporte-devauto) —
+  resume generator that reads real DIO progress and writes an always-updated CV
+- [**Sentinela do Foco**](https://github.com/RaybowFlash-cf/sentinela-do-foco) —
+  focus timer with a distraction thermometer and mental-load reports
+- [**Maré Segura**](https://github.com/RaybowFlash-cf/mare-segura) —
+  safe tide-window calculator using a simplified harmonic model
+- [**Bolso de Energia**](https://github.com/RaybowFlash-cf/bolso-de-energia) —
+  electricity bill estimator per appliance with a "villain" consumption ranking
+
+## 🛠️ Tech Stack
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=black" alt="Cypress"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
+
 ## ⚡ Glorious Purpose
 
 Trickster. Builder. **God of Mischief.**
 
 I bend **TypeScript**, **Python** and a little **HTML** to my will — crafting
 automations, AI-powered platforms and interfaces that shouldn't exist (but do).
-
-Most of my greatest tricks happen in the shadows. **My repositories are private —
-until the time is right.**
-
+The shadows are over: the tricks are now public.
 
 <em>"Your savior is here."</em>
+
+## 📫 Connect
+
+- DIO: [joao_victor_carvalho_viana](https://web.dio.me/users/joao_victor_carvalho_viana)
+- Location: Divino, MG — Brazil
 
 </div>
